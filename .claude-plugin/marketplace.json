@@ -1,0 +1,17 @@
+{
+  "name": "ralpberry-design",
+  "description": "Design and UI/UX skills for coding agents by Ralpberry Labs.",
+  "owner": {
+    "name": "Ralpberry Labs",
+    "url": "https://github.com/Ralpberry-Labs"
+  },
+  "plugins": [
+    {
+      "name": "ui-ux-design-skill",
+      "source": "./",
+      "description": "Design sense for coding agents: tokens, type, color, spacing, layout, states and a review checklist.",
+      "category": "design",
+      "tags": ["design-system", "ui", "ux", "accessibility"]
+    }
+  ]
+}

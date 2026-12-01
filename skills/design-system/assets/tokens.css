@@ -1,0 +1,153 @@
+/*
+  Starter design tokens. Copy into your project, then:
+  1. Replace the brand ramp using: python3 scripts/palette.py "#yourcolor" --name brand --css
+  2. Adjust the type scale using:   python3 scripts/type_scale.py --ratio 1.25
+  Components should use the SEMANTIC tokens (bottom section), not the ramps.
+*/
+:root {
+  color-scheme: light dark;
+
+  /* Neutral ramp */
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  --color-neutral-950: #020617;
+
+  /* Brand ramp (generated from #2563eb with scripts/palette.py) */
+  --color-brand-50: #f0f5ff;
+  --color-brand-100: #dce8ff;
+  --color-brand-200: #bed5ff;
+  --color-brand-300: #96baff;
+  --color-brand-400: #699bff;
+  --color-brand-500: #3f7dff;
+  --color-brand-600: #2361e9;
+  --color-brand-700: #134ac4;
+  --color-brand-800: #08369c;
+
+  /* Status */
+  --color-red-600: #dc2626;
+  --color-red-400: #f87171;
+  --color-green-700: #15803d;
+  --color-green-400: #4ade80;
+  --color-amber-700: #b45309;
+  --color-amber-400: #fbbf24;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-size-xs: 0.75rem;   /* 12px */
+  --font-size-sm: 0.875rem;  /* 14px */
+  --font-size-base: 1rem;    /* 16px */
+  --font-size-lg: 1.125rem;  /* 18px */
+  --font-size-xl: 1.25rem;   /* 20px */
+  --font-size-2xl: 1.5rem;   /* 24px */
+  --font-size-3xl: 1.875rem; /* 30px */
+  --font-size-4xl: 2.25rem;  /* 36px */
+  --line-height-tight: 1.2;
+  --line-height-snug: 1.35;
+  --line-height-normal: 1.5;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+
+  /* Spacing (4px grid) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Shape and depth */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
+  --shadow-md: 0 4px 12px rgb(15 23 42 / 0.08);
+  --shadow-lg: 0 12px 32px rgb(15 23 42 / 0.12);
+
+  /* Layering */
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-overlay: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Semantic tokens: light theme */
+  --color-bg: var(--color-neutral-0);
+  --color-surface: var(--color-neutral-50);
+  --color-surface-raised: var(--color-neutral-0);
+  --color-border: var(--color-neutral-300);
+  --color-text: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-600);
+  --color-primary: var(--color-brand-600);
+  --color-primary-hover: var(--color-brand-700);
+  --color-on-primary: var(--color-neutral-0);
+  --color-focus: var(--color-brand-600);
+  --color-danger: var(--color-red-600);
+  --color-success: var(--color-green-700);
+  --color-warning: var(--color-amber-700);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: var(--color-neutral-950);
+    --color-surface: var(--color-neutral-900);
+    --color-surface-raised: var(--color-neutral-800);
+    --color-border: var(--color-neutral-700);
+    --color-text: var(--color-neutral-50);
+    --color-text-muted: var(--color-neutral-300);
+    --color-primary: var(--color-brand-400);
+    --color-primary-hover: var(--color-brand-300);
+    --color-on-primary: var(--color-neutral-950);
+    --color-focus: var(--color-brand-300);
+    --color-danger: var(--color-red-400);
+    --color-success: var(--color-green-400);
+    --color-warning: var(--color-amber-400);
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-bg: var(--color-neutral-950);
+  --color-surface: var(--color-neutral-900);
+  --color-surface-raised: var(--color-neutral-800);
+  --color-border: var(--color-neutral-700);
+  --color-text: var(--color-neutral-50);
+  --color-text-muted: var(--color-neutral-300);
+  --color-primary: var(--color-brand-400);
+  --color-primary-hover: var(--color-brand-300);
+  --color-on-primary: var(--color-neutral-950);
+  --color-focus: var(--color-brand-300);
+  --color-danger: var(--color-red-400);
+  --color-success: var(--color-green-400);
+  --color-warning: var(--color-amber-400);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}

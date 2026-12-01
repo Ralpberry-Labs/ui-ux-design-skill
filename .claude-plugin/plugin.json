@@ -1,0 +1,13 @@
+{
+  "name": "ui-ux-design-skill",
+  "version": "1.0.0",
+  "description": "A design-system skill that gives coding agents design sense: type scales, color and contrast, spacing, layout, component states, dark mode and a review checklist, with checking scripts.",
+  "author": {
+    "name": "Ralpberry Labs",
+    "url": "https://github.com/Ralpberry-Labs"
+  },
+  "homepage": "https://github.com/Ralpberry-Labs/ui-ux-design-skill",
+  "repository": "https://github.com/Ralpberry-Labs/ui-ux-design-skill",
+  "license": "MIT",
+  "keywords": ["design-system", "ui", "ux", "accessibility", "design-tokens", "frontend"]
+}

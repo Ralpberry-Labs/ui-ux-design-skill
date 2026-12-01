@@ -1,0 +1,5 @@
+{
+  "description": "UI/UX design skill for AI coding agents (Agent Skills SKILL.md + Claude Code plugin): type scales, color and WCAG contrast, spacing grid, layout, component states, dark mode tokens and a review checklist, with Python contrast, palette, type-scale and CSS audit scripts.",
+  "topics": ["ui-ux", "ui-ux-design", "agent-skills", "claude-code", "claude-skills", "design-system", "design-tokens", "accessibility", "wcag", "typography", "color-palette", "frontend", "css"],
+  "pages": true
+}

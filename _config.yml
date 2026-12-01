@@ -1,0 +1,6 @@
+title: "UI/UX Design Skill for AI Coding Agents: Type Scales, Color, Spacing and a Design Review Checklist"
+description: "UI/UX design skill for AI coding agents (Agent Skills SKILL.md + Claude Code plugin): type scales, color and WCAG contrast, spacing grid, layout, component states, dark mode tokens and a review checklist, with Python contrast, palette, type-scale and CSS audit scripts."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
